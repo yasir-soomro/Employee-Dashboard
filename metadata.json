@@ -1,0 +1,5 @@
+{
+  "name": "EliteCorp Employee Dashboard",
+  "description": "A high-end, dark-mode corporate employee dashboard featuring real-time stats, Kanban tasks, activity feeds, and team presence with a glassmorphism aesthetic.",
+  "requestFramePermissions": []
+}
